@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vqgqafvu\main.py", line 3, in <module>
+    print(",".join(*s[i]),end=" ")
+          ~~~~~~~~^^^^^^^
+TypeError: str.join() takes exactly one argument (3 given)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1i1e0ive\main.py", line 3, in <module>
+    print(",".join(*s[i]),end=" ")
+          ~~~~~~~~^^^^^^^
+TypeError: can only join an iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1x5h023k\main.py", line 3, in <module>
+    print(",".join(*s[i]),end=" ")
+          ~~~~~~~~^^^^^^^
+TypeError: str.join() takes exactly one argument (2 given)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9e69qpdq\main.py", line 3, in <module>
+    print(",".join(*s[i]),end=" ")
+          ~~~~~~~~^^^^^^^
+TypeError: str.join() takes exactly one argument (5 given)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dhaydxcl\main.py", line 3, in <module>
+    print(",".join(*s[i]),end=" ")
+          ~~~~~~~~^^^^^^^
+TypeError: str.join() takes exactly one argument (2 given)

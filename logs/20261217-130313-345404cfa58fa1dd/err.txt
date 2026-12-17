@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mu85v5h6\main.py", line 3, in <module>
+    print(*i,end=" ")
+    ~~~~~^^^^^^^^^^^^
+TypeError: print() argument after * must be an iterable, not int
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1q7rs26x\main.py", line 3, in <module>
+    print(*i,end=" ")
+    ~~~~~^^^^^^^^^^^^
+TypeError: print() argument after * must be an iterable, not int
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-516wt2uo\main.py", line 3, in <module>
+    print(*i,end=" ")
+    ~~~~~^^^^^^^^^^^^
+TypeError: print() argument after * must be an iterable, not int
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0m2vf_qu\main.py", line 3, in <module>
+    print(*i,end=" ")
+    ~~~~~^^^^^^^^^^^^
+TypeError: print() argument after * must be an iterable, not int
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xbomig9o\main.py", line 3, in <module>
+    print(*i,end=" ")
+    ~~~~~^^^^^^^^^^^^
+TypeError: print() argument after * must be an iterable, not int
